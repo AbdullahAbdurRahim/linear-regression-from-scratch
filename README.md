@@ -13,11 +13,11 @@ I built this personal project to implement linear regression from scratch in Pyt
 
 ## Files
 
-* `main.py` — Main script containing the model, math, testing code, and plots.
+* `linear_regression.py` — Main script containing the model, math, testing code, and plots.
 
 ## Current Status & Notes
 
-* There is commented-out testing code and dataset generation logic left in `main.py` from experimenting with different ideas.
+* There is commented-out testing code and dataset generation logic left in `linear_regression.py` from experimenting with different ideas.
 * There are plans to make it support multidimensional datasets and feature selections such as **Ridge** and **Lasso**.
 * It’s meant to show my raw process of building a model from the ground up, making mistakes, and figuring out how the underlying math actually works.
 
@@ -28,10 +28,10 @@ I built this personal project to implement linear regression from scratch in Pyt
 pip install numpy pandas matplotlib scikit-learn
 
 # Run the script
-python main.py
+python linear_regression.py
 ```
 
-*Note: Data generation code is included directly in `main.py` and can be uncommented or modified to generate new test datasets.*
+*Note: Data generation code is included directly in `linear_regression.py` and can be uncommented or modified to generate new test datasets.*
 
 ## What I Learned
 
